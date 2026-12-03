@@ -43,4 +43,5 @@ def main():
     print(f"The solution is: {result}")
 
 
-main()
+if __name__ == "__main__":
+    main()
